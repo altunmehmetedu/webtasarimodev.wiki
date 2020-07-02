@@ -1,0 +1,1 @@
+![](https://mehmetaltunkaya.com/webtasarimtekniklerifinal/ss.png)
